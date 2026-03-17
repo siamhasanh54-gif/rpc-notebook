@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<notebook>
+  <topic name="python">
+    <note>
+      <timestamp>2026-03-17T12:39:00</timestamp>
+      <text>python is easy</text>
+      </note>
+    <note>
+      <timestamp>2026-03-17T12:39:56</timestamp>
+      <text>python is fun</text>
+      </note>
+    <note>
+      <timestamp>2026-03-17T12:42:44</timestamp>
+      <text>Wikipedia results:
+- Python (programming language): https://en.wikipedia.org/wiki/Python_(programming_language)
+- History of Python: https://en.wikipedia.org/wiki/History_of_Python
+- Outline of the Python programming language: https://en.wikipedia.org/wiki/Outline_of_the_Python_programming_language</text>
+      </note>
+    </topic>
+  </notebook>
